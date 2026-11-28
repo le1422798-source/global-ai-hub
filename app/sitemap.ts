@@ -2,7 +2,7 @@
 import type { MetadataRoute } from "next";
 import { supabase } from "@/lib/supabase";
 
-const baseUrl = "http://localhost:3000";
+const baseUrl = "https://global-ai-hub-puce.vercel.app";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPages = [
