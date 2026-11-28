@@ -15,6 +15,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://global-ai-hub-puce.vercel.app"),
+
+  verification: {
+    google: "3GIha_l0zA1YAMviwoSnN-pZUSY_go4bxJ899_K91lI",
+  },
+
   title: {
     default: "Global AI Hub | Discover the Best AI Tools",
     template: "%s | Global AI Hub",
